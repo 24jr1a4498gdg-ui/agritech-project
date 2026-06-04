@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AgriTech - Team Tech Astra</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<header>
+<h1>🌱 AgriTech</h1>
+<p>Solar-Powered Air-Assisted Organic Pest Control System for Chilli Crops</p>
+<p>Team Tech Astra | KKR & KSR Institute of Technology and Sciences</p>
+</header>
+
+<section>
+<h2>Farmer Dashboard</h2>
+
+<input id="acres" type="number" placeholder="Field Area (Acres)">
+<input id="cycles" type="number" placeholder="Spraying Cycles">
+
+<button onclick="calculate()">Calculate</button>
+
+<div id="results"></div>
+
+<canvas id="sprayChart"></canvas>
+<canvas id="costChart"></canvas>
+
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
